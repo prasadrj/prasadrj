@@ -8,7 +8,7 @@ Prepared for discussion with TensorPass. This is an AI-assisted proposal, not co
 
 AI Connect is TensorPass's open-source SDK for adding AI capabilities to websites using visitors' own supported AI accounts through AI Wallet. According to the project documentation, this avoids per-answer inference charges and provider-key management for the site operator; the visitor's provider usage limits still apply. Website-specific data and actions can be exposed through an MCP server. A site key and the documented onboarding flow matter for the experience. Claims should be validated with the team before publication.
 
-Primary source: [AI Connect README](https://github.com/tensorpass/aiconnect/blob/36a1f3906167ba91d0970a7b9c45154d6bd4f519/README.md), reviewed 25 December 2026; [documentation](https://tensorpass.app/docs); [official example](https://github.com/tensorpass/aiconnect/tree/main/examples/web-components). No live SDK integration was performed for this proposal.
+Primary source: [AI Connect README](https://github.com/tensorpass/aiconnect/blob/main/README.md), reviewed 25 December 2026; [documentation](https://tensorpass.app/docs); [official example](https://github.com/tensorpass/aiconnect/tree/main/examples/web-components). No live SDK integration was performed for this proposal.
 
 ## 2. Market hypothesis: two audiences, one adoption loop
 
